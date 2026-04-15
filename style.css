@@ -1,0 +1,195 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* FONDO GENERAL */
+body{
+    background: linear-gradient(120deg, #e0f7ff, #ffffff);
+}
+
+/* NAVBAR */
+/* SIDEBAR */
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:230px;
+    height:100%;
+    background: linear-gradient(180deg,#00b4db,#0083b0);
+    padding:30px 20px;
+    color:white;
+    box-shadow: 4px 0 15px rgba(0,0,0,0.2);
+}
+
+/* LOGO */
+.sidebar .logo{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:22px;
+}
+
+/* MENÚ */
+.sidebar .menu{
+    display:flex;
+    flex-direction:column;
+}
+
+.sidebar .menu a{
+    color:white;
+    text-decoration:none;
+    padding:12px 15px;
+    margin:10px 0;
+    border-radius:10px;
+    transition:0.3s;
+    font-weight:600;
+}
+
+/* HOVER */
+.sidebar .menu a:hover{
+    background: rgba(255,255,255,0.2);
+    transform: translateX(5px);
+}
+
+/* AJUSTE DEL CONTENIDO */
+body{
+    margin-left:230px;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:#d1f7ff;
+}
+
+/* BANNER */
+.banner{
+    position:relative;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    margin-top:30px;
+}
+
+.img-banner{
+    width:90%;
+    border-radius:20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    filter: brightness(0.85);
+}
+
+/* TEXTO SOBRE IMAGEN */
+.texto-banner{
+    position:absolute;
+    bottom:50px;
+    background:rgba(0,0,0,0.6);
+    padding:25px 50px;
+    border-radius:20px;
+    text-align:center;
+    color:white;
+    max-width:70%;
+    backdrop-filter: blur(5px);
+}
+
+.texto-banner h1{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+.texto-banner p{
+    font-size:17px;
+    line-height:1.5;
+}
+
+/* DESCRIPCIÓN */
+.descripcion{
+    width:85%;
+    margin:40px auto;
+    text-align:center;
+    color:#444;
+    font-size:16px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* EFECTO HOVER TARJETA */
+.descripcion:hover{
+    transform: scale(1.02);
+    transition:0.3s;
+}
+.sobre {
+    text-align: center;
+    padding: 40px;
+}
+
+.descripcion {
+    max-width: 700px;
+    margin: 15px auto;
+    font-size: 18px;
+}
+
+.creadores {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 30px;
+}
+
+.persona {
+    text-align: center;
+}
+
+.persona img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* 🔥 hace la imagen circular */
+    object-fit: cover;
+    border: 4px solid #6ec6ff;
+}
+
+.contacto {
+    margin-top: 40px;
+    background: #f0f8ff;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.contenido {
+    padding: 40px;
+    text-align: center;
+}
+
+.contenido p {
+    max-width: 700px;
+    margin: 15px auto;
+    font-size: 18px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: #e3f2fd;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 10px;
+    width: 60%;
+}
